@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Salmane — Web & Python Developer</title>
+  <style>
+    :root{--accent:#0b72ff;--bg:#f7f9fc;--card:#ffffff;--muted:#6b7280}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;margin:0;background:var(--bg);color:#111}
+    header{background:linear-gradient(90deg,var(--card),#e9f0ff);padding:36px 20px;text-align:center;box-shadow:0 2px 6px rgba(2,6,23,0.06)}
+    .container{max-width:980px;margin:24px auto;padding:0 18px}
+    h1{margin:0;font-size:28px}
+    p.lead{color:var(--muted);margin:8px 0 18px}
+    .grid{display:grid;grid-template-columns:1fr;gap:16px}
+    @media(min-width:780px){.grid{grid-template-columns:2fr 1fr}}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 20px rgba(11,20,40,0.06)}
+    .services li{margin:8px 0}
+    .btn{display:inline-block;padding:10px 14px;border-radius:8px;background:var(--accent);color:#fff;text-decoration:none}
+    footer{margin:28px 0 80px;text-align:center;color:var(--muted);font-size:14px}
+    .mini{font-size:13px;color:var(--muted)}
+    .tech{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+    .tech span{background:#f1f5f9;padding:6px 8px;border-radius:8px;font-size:13px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Salman — Web Developer & Python Programmer</h1>
+      <p class="lead">I build modern responsive websites and Python automation tools that save time and help small businesses grow.</p>
+      <a class="btn" href="#contact">Hire me / Contact</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="grid">
+      <section class="card">
+        <h2>About me</h2>
+        <p class="mini">
+          I am a web developer and Python programmer with experience in HTML/CSS/JavaScript and Python automation. I deliver fast, clean code and ensure good user experience on all devices.
+        </p>
+
+        <div>
+          <h4>Restaurant Landing</h4>
+          <p class="mini">Responsive single-page site with menu and contact form.</p>
+        </div>
+        <div>
+          <h4>Inventory Automation</h4>
+          <p class="mini">Python script to generate reports from CSV files (demo).</p>
+        </div>
+        <div>
+          <h4>Portfolio</h4>
+          <p class="mini">A multi-page demo site showing sample works.</p>
+        </div>
+
+        <h3 style="margin-top:14px">Skills & Tools</h3>
+        <div class="tech">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span><span>Django/Flask</span><span>Git</span><span>APIs</span>
+        </div>
+      </section>
+
+      <aside class="card">
+        <h3>Services I offer</h3>
+        <ul class="services">
+          <li>Responsive website (HTML/CSS/JS)</li>
+          <li>Website fixes and optimization</li>
+          <li>Custom Python scripts & automation</li>
+          <li>Web scraping & data extraction</li>
+        </ul>
+
+        <h3 style="margin-top:12px">Rates (examples)</h3>
+        <p class="mini">Small website from $20 • 3–page site from $50 • Custom Python script from $15</p>
+
+        <h3 style="margin-top:12px">Contact</h3>
+        <p class="mini">Email: <strong>your-email@example.com</strong></p>
+        <p><a class="btn" id="contact" href="mailto:salmanebelladjou.mb@gmail.com">Email me</a></p>
+      </aside>
+    </div>
+
+    <section style="margin-top:18px" class="card">
+      <h3>How I work</h3>
+      <ol>
+        <li>We talk about the project and agree scope and price.</li>
+        <li>I deliver a first draft for review (usually 1–3 days).</li>
+        <li>You request changes; I finalize and deliver source files.</li>
+      </ol>
+      <p class="mini">All code is clean and documented. I provide a brief guide to run or edit the project if needed.</p>
+    </section>
+
+    <footer>
+      © <span id="year"></span> Salman — Web & Python Developer • Built with simple HTML
+    </footer>
+  </main>
+
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
